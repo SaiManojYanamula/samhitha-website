@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Menu, X, Phone, Mail, Calendar, Facebook, Instagram, Linkedin } from "lucide-react";
+import logo from "@/assets/kimaya-logo.jpeg.asset.json";
 
 const links = [
   { label: "Home", href: "#home" },
@@ -31,11 +32,7 @@ export function Header() {
       {/* Main nav */}
       <div className="relative flex items-center justify-between px-6 lg:px-12 py-4">
         <a href="#home" className="flex items-center gap-2">
-          <div className="grid h-11 w-11 place-items-center rounded-full bg-primary text-primary-foreground font-black">PS</div>
-          <div className="leading-tight">
-            <div className="font-black text-primary">PS CLINIC</div>
-            <div className="text-[10px] uppercase tracking-widest text-muted-foreground">Obstetrics & Gynecology</div>
-          </div>
+          <img src={logo.url} alt="Kimaya Gynec and Fertility Center" className="h-12 md:h-14 w-auto" />
         </a>
 
         <nav className="hidden lg:flex items-center gap-8 text-sm font-medium">

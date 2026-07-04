@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Menu, X, Phone, Mail, Calendar, Facebook, Instagram, Linkedin } from "lucide-react";
-import logo from "@/assets/kimaya-logo.jpeg.asset.json";
+import logo from "@/assets/kimaya-logo.png.asset.json";
 
 const links = [
   { label: "Home", href: "#home" },

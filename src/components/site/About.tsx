@@ -1,0 +1,55 @@
+import { MessageCircle } from "lucide-react";
+import doctorConsult from "@/assets/doctor-consult.jpg";
+import doctorHero from "@/assets/doctor-hero.jpg";
+
+const stats = [
+  { value: "4+", label: "Years Of Experience" },
+  { value: "103+", label: "Successful Treatments" },
+  { value: "32+", label: "Happy Patients" },
+];
+
+export function About() {
+  return (
+    <section id="about" className="py-16 lg:py-24">
+      <div className="mx-auto max-w-7xl px-6 lg:px-12">
+        <div className="grid lg:grid-cols-3 gap-6 mb-12">
+          {stats.map((s) => (
+            <div key={s.label} className="rounded-2xl border border-border bg-card p-8 text-center shadow-sm">
+              <div className="text-5xl font-black text-primary">{s.value}</div>
+              <div className="mt-2 text-muted-foreground">{s.label}</div>
+            </div>
+          ))}
+        </div>
+
+        <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid grid-cols-2 gap-4">
+            <img src={doctorHero} alt="Doctor portrait" className="rounded-2xl object-cover w-full h-[480px]" loading="lazy" width={768} height={1024} />
+            <img src={doctorConsult} alt="Doctor with patient" className="rounded-2xl object-cover w-full h-[480px] mt-10" loading="lazy" width={1024} height={768} />
+          </div>
+          <div>
+            <div className="text-accent uppercase tracking-widest text-sm font-bold">Providing Trusted Gynecology Care in Hyderabad</div>
+            <h2 className="mt-3 text-3xl md:text-4xl font-black leading-tight">
+              Meet Dr. Saumya Rajput — Gynecologist in Hyderabad
+            </h2>
+            <p className="mt-5 text-muted-foreground">
+              A highly skilled Consultant Obstetrician and Gynecologist dedicated to comprehensive
+              and compassionate care for women. Trained at leading Indian institutions, she brings
+              advanced clinical expertise in managing routine gynecological concerns as well as
+              high-risk pregnancies.
+            </p>
+            <p className="mt-4 text-muted-foreground">
+              Her focus areas include minimally invasive gynecological procedures, pregnancy care,
+              and reproductive health — ensuring safe, effective, and modern treatment for every patient.
+            </p>
+            <div className="mt-8 flex flex-wrap gap-4">
+              <a href="#about" className="rounded-full bg-primary text-primary-foreground px-6 py-3 font-semibold">About the Doctor</a>
+              <a href="https://wa.me/917386429595" className="inline-flex items-center gap-2 rounded-full border border-accent text-accent px-6 py-3 font-semibold">
+                <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

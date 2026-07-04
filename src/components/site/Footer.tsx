@@ -1,4 +1,5 @@
 import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
+import logo from "@/assets/kimaya-logo.jpeg.asset.json";
 
 export function Footer() {
   return (

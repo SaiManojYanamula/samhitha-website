@@ -6,9 +6,7 @@ export function Footer() {
     <footer id="contact" className="bg-foreground text-background/90">
       <div className="mx-auto max-w-7xl px-6 lg:px-12 py-16 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
         <div>
-          <div className="bg-background rounded-lg p-3 inline-block">
-            <img src={logo.url} alt="Kimaya Gynec and Fertility Center" className="h-14 w-auto" />
-          </div>
+          <img src={logo.url} alt="Kimaya Gynec and Fertility Center" className="h-14 w-auto" />
           <p className="mt-4 text-sm opacity-80">
             Compassionate, expert gynecology and pregnancy care in Hyderabad — from routine
             checkups to advanced laparoscopic treatments.

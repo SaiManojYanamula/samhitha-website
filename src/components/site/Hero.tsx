@@ -40,7 +40,7 @@ export function Hero() {
         <div className="grid grid-cols-2 gap-4">
           <div className="relative rounded-2xl overflow-hidden bg-card shadow-md">
             <img src={doctorHero} alt="Dr. Samhitha Alukur" className="w-full h-[420px] object-cover" width={768} height={1024} />
-            <div className="absolute bottom-3 left-3 right-3 rounded-xl bg-background/90 backdrop-blur px-4 py-2 text-center font-bold text-primary tracking-wide">
+            <div className="absolute bottom-3 left-3 right-3 rounded-xl bg-background/90 backdrop-blur px-4 py-2 text-center font-bold text-accent tracking-wide">
               DR. SAMHITHA ALUKUR
             </div>
           </div>

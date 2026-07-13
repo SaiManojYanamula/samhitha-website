@@ -30,7 +30,7 @@ export function Footer() {
         <div>
           <h3 className="font-bold text-lg text-background">Get in Touch</h3>
           <ul className="mt-4 space-y-3 text-sm">
-            <li className="flex gap-3"><MapPin className="h-4 w-4 mt-0.5 text-primary shrink-0" /> Hyderabad, Telangana, India</li>
+            <li className="flex gap-3"><MapPin className="h-4 w-4 mt-0.5 text-primary shrink-0" /> 102, Prajana Elite, Anjaneya Nagar Main Rd, Anjaneya Nagar, Moosapet, Kukatpally, Hyderabad, Telangana 500018</li>
             <li className="flex gap-3"><Phone className="h-4 w-4 mt-0.5 text-primary shrink-0" /> +91-95500 01640</li>
             <li className="flex gap-3"><Mail className="h-4 w-4 mt-0.5 text-primary shrink-0" /> kimayagynecfertility@gmail.com</li>
           </ul>

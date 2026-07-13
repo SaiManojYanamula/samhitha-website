@@ -14,7 +14,7 @@ const services = [
 
 const marqueeItems = [
   "Advanced Gynecology Care",
-  "High-Risk Pregnancy Expert",
+  
   "Personalized Women's Care",
   "Modern Laparoscopic Surgery",
   "Safe & Comfortable Delivery",

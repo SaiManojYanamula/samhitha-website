@@ -1,19 +1,19 @@
 import { Baby, HeartPulse, Stethoscope, Sparkles, Flower2, Scissors, Moon, ShieldCheck, Sparkle } from "lucide-react";
 
 const services = [
-  { icon: Flower2, title: "Infertility", desc: "Comprehensive evaluation and fertility guidance to support your journey toward successful conception." },
-  { icon: Sparkle, title: "Cosmetic Care", desc: "Aesthetic and wellness treatments designed to enhance confidence and feminine health." },
-  { icon: Scissors, title: "Laparoscopic", desc: "Advanced minimally invasive procedures with quicker recovery and less discomfort." },
-  { icon: Sparkles, title: "PCOS & Hormonal Disorder", desc: "Personalized care plans to manage PCOS, irregular periods and hormonal issues effectively." },
-  { icon: Stethoscope, title: "Gynaecological Consultation", desc: "Expert diagnosis and treatment for menstrual issues, infections and hormonal imbalances." },
-  { icon: Moon, title: "Menstrual and Menopausal", desc: "Comprehensive care for period issues and a smooth transition through menopause." },
-  { icon: ShieldCheck, title: "Preventive Women's Health Check Up", desc: "Regular screenings for early detection and long-term wellness." },
-  { icon: Baby, title: "Normal & Caesarean Pregnancy", desc: "Safe and expertly managed deliveries with advanced medical care and comfort." },
+  { icon: Flower2, title: "Cosmic Gynecology", desc: "Holistic women's wellness rooted in nature's rhythms, hormonal balance, and mindful reproductive health." },
+  { icon: HeartPulse, title: "High-Risk Pregnancy Management", desc: "Specialized care for complicated pregnancies ensuring safety for both mother and baby." },
+  { icon: Baby, title: "Normal & Cesarean Delivery", desc: "Safe and expertly managed deliveries with advanced medical care and comfort." },
+  { icon: Stethoscope, title: "Gynecological Consultation", desc: "Expert diagnosis and treatment for menstrual issues, infections and hormonal imbalances." },
+  { icon: Sparkles, title: "PCOS & Hormonal Disorder Treatment", desc: "Personalized care plans to manage PCOS, irregular periods and hormonal issues effectively." },
+  { icon: Sparkle, title: "Infertility & Fertility Counseling", desc: "Comprehensive evaluation and guidance to support successful conception." },
+  { icon: Scissors, title: "Laparoscopic (Minimally Invasive) Surgery", desc: "Advanced minimally invasive procedures with quicker recovery and less discomfort." },
+  { icon: Moon, title: "Menstrual & Menopause Care", desc: "Comprehensive care for period issues and a smooth transition through menopause." },
+  { icon: ShieldCheck, title: "Preventive Women's Health Checkups", desc: "Regular screenings for early detection and long-term wellness." },
 ];
 
 const marqueeItems = [
   "Advanced Gynecology Care",
-  
   "Personalized Women's Care",
   "Modern Laparoscopic Surgery",
   "Safe & Comfortable Delivery",

@@ -18,6 +18,9 @@ export function WhyChoose() {
             <h2 className="mt-3 text-3xl md:text-4xl font-black leading-tight max-w-2xl">
               Why Choose Dr. Samhitha Alukur for Gynecology Care?
             </h2>
+            <p className="mt-4 text-muted-foreground max-w-2xl">
+              Compassionate, expert care tailored to every stage of a woman's life — from routine wellness to advanced gynecology treatments.
+            </p>
           </div>
           <div className="flex gap-4">
             <div className="rounded-2xl bg-primary text-primary-foreground px-6 py-4 text-center">

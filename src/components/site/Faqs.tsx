@@ -22,7 +22,7 @@ export function Faqs() {
           <p className="mt-4 text-muted-foreground">
             Answers to common queries about gynecological care, pregnancy, and treatments.
           </p>
-          <a href="https://wa.me/917386429595" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-semibold">
+          <a href="https://wa.me/919550001640" className="mt-6 inline-flex items-center gap-2 rounded-full bg-primary text-primary-foreground px-6 py-3 font-semibold">
             <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
           </a>
         </div>

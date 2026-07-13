@@ -27,10 +27,10 @@ export function CtaBlogs() {
               </span>
               Make an Appointment
             </a>
-            <a href="tel:+917386429595" className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/40 px-6 py-3 font-semibold">
+            <a href="tel:+919550001640" className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/40 px-6 py-3 font-semibold">
               <Phone className="h-4 w-4" /> Call Now
             </a>
-            <a href="https://wa.me/917386429595" className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/40 px-6 py-3 font-semibold">
+            <a href="https://wa.me/919550001640" className="inline-flex items-center gap-2 rounded-full border border-primary-foreground/40 px-6 py-3 font-semibold">
               <MessageCircle className="h-4 w-4" /> WhatsApp
             </a>
           </div>

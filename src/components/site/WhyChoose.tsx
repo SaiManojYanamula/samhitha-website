@@ -21,6 +21,25 @@ export function WhyChoose() {
             <p className="mt-4 text-muted-foreground max-w-2xl">
               Compassionate, expert care tailored to every stage of a woman's life — from routine wellness to advanced gynecology treatments.
             </p>
+            <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
+              {[
+                "Infertility",
+                "Cosmetic care",
+                "Laparoscopic",
+                "PCOS and hormonal disorder",
+                "Gynaecological consultation",
+                "Menstrual and menopausal",
+                "Preventive women's health check up",
+                "Normal and caesarean pregnancy",
+              ].map((item) => (
+                <div
+                  key={item}
+                  className="rounded-xl bg-primary/10 border border-primary/20 px-3 py-2 text-sm font-semibold text-foreground text-center"
+                >
+                  {item}
+                </div>
+              ))}
+            </div>
           </div>
           <div className="flex gap-4">
             <div className="rounded-2xl bg-primary text-primary-foreground px-6 py-4 text-center">

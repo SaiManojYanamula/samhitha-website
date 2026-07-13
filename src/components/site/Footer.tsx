@@ -21,17 +21,8 @@ export function Footer() {
         <div>
           <h3 className="font-bold text-lg text-background">Quick Links</h3>
           <ul className="mt-4 space-y-2 text-sm">
-            {["Home", "About Us", "Our Services", "Gallery", "Testimonials", "Blogs", "Contact"].map((l) => (
+            {["Home", "About Us", "Gallery", "Testimonials", "Blogs", "Contact"].map((l) => (
               <li key={l}><a href={`#${l.toLowerCase().replace(/\s+/g, "")}`} className="hover:text-primary">{l}</a></li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
-          <h3 className="font-bold text-lg text-background">Services</h3>
-          <ul className="mt-4 space-y-2 text-sm">
-            {["Pregnancy Care", "Laparoscopic Surgery", "PCOS Treatment", "Fertility Counseling", "Menopause Care"].map((l) => (
-              <li key={l}><a href="#services" className="hover:text-primary">{l}</a></li>
             ))}
           </ul>
         </div>

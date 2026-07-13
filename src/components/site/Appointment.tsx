@@ -1,7 +1,7 @@
 import { CalendarCheck, ClipboardList, HeartHandshake, Repeat } from "lucide-react";
 
 const steps = [
-  { icon: CalendarCheck, title: "1. Book Consultation", desc: "Schedule your visit with Dr. Samhitha Alkuri for expert gyne care." },
+  { icon: CalendarCheck, title: "1. Book Consultation", desc: "Schedule your visit with Dr. Samhitha Alukur for expert gyne care." },
   { icon: ClipboardList, title: "2. Doctor Evaluation", desc: "Comprehensive checkup for accurate diagnosis and understanding of your concern." },
   { icon: HeartHandshake, title: "3. Personalized Treatment", desc: "Customized care plan for pregnancy, gyne issues, or fertility needs." },
   { icon: Repeat, title: "4. Follow-Up Care", desc: "Regular follow-ups and guidance for a safe and healthy recovery journey." },

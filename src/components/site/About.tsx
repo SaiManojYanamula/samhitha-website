@@ -43,7 +43,7 @@ export function About() {
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <a href="#about" className="rounded-full bg-primary text-primary-foreground px-6 py-3 font-semibold">About the Doctor</a>
-              <a href="https://wa.me/917386429595" className="inline-flex items-center gap-2 rounded-full border border-accent text-accent px-6 py-3 font-semibold">
+              <a href="https://wa.me/919550001640" className="inline-flex items-center gap-2 rounded-full border border-accent text-accent px-6 py-3 font-semibold">
                 <MessageCircle className="h-4 w-4" /> Chat on WhatsApp
               </a>
             </div>

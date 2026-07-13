@@ -18,7 +18,7 @@ export function Header() {
       {/* Top bar */}
       <div className="hidden md:flex items-center justify-between px-6 lg:px-12 py-2 text-sm border-b border-border">
         <div className="flex items-center gap-6 text-muted-foreground">
-          <span className="flex items-center gap-2"><Phone className="h-4 w-4 text-accent" /> +91-7386429595</span>
+          <span className="flex items-center gap-2"><Phone className="h-4 w-4 text-accent" /> +91-95500 01640</span>
           <span className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> psclinic.care@example.com</span>
         </div>
         <div className="flex items-center gap-3">
@@ -46,7 +46,7 @@ export function Header() {
           </div>
           <div className="leading-tight">
             <div className="text-[11px] uppercase tracking-widest opacity-90">Book an Appointment</div>
-            <div className="font-bold">+91-7386429595</div>
+            <div className="font-bold">+91-95500 01640</div>
           </div>
         </div>
 
@@ -60,7 +60,7 @@ export function Header() {
               {links.map((l) => (
                 <a key={l.href} href={l.href} onClick={() => setOpen(false)} className="px-3 py-2 rounded-md hover:bg-muted">{l.label}</a>
               ))}
-              <a href="tel:+917386429595" className="mt-2 rounded-full bg-primary text-primary-foreground text-center py-3 font-semibold">Call +91-7386429595</a>
+              <a href="tel:+919550001640" className="mt-2 rounded-full bg-primary text-primary-foreground text-center py-3 font-semibold">Call +91-95500 01640</a>
             </nav>
           </div>
         )}

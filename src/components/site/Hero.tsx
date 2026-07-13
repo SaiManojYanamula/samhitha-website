@@ -25,13 +25,13 @@ export function Hero() {
               </span>
               Make An Appointment
             </a>
-            <a href="tel:+917386429595" className="flex items-center gap-3">
+            <a href="tel:+919550001640" className="flex items-center gap-3">
               <span className="grid h-12 w-12 place-items-center rounded-full bg-accent text-accent-foreground">
                 <PhoneCall className="h-5 w-5" />
               </span>
               <span>
                 <span className="block text-primary font-bold">Call Now</span>
-                <span className="text-muted-foreground text-sm">+91-7386429595</span>
+                <span className="text-muted-foreground text-sm">+91-95500 01640</span>
               </span>
             </a>
           </div>

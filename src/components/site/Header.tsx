@@ -5,7 +5,6 @@ import logo from "@/assets/kimaya-logo-clean.png.asset.json";
 const links = [
   { label: "Home", href: "#home" },
   { label: "About Us", href: "#about" },
-  { label: "Our Services", href: "#services" },
   { label: "Gallery", href: "#gallery" },
   { label: "Testimonials", href: "#testimonials" },
   { label: "Blogs", href: "#blogs" },

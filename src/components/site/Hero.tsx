@@ -1,6 +1,6 @@
 import { ArrowRight, PhoneCall, Stethoscope } from "lucide-react";
-import doctorHero from "@/assets/doctor-hero.jpg";
-import newbornCare from "@/assets/newborn-care.jpg";
+import doctorHero from "@/assets/hero-doctor.png.asset.json";
+import newbornCare from "@/assets/hero-newborn.png.asset.json";
 
 export function Hero() {
   return (

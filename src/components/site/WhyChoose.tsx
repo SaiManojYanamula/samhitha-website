@@ -16,7 +16,7 @@ export function WhyChoose() {
           <div>
             <div className="text-accent uppercase tracking-widest text-sm font-bold">— Why Choose Us</div>
             <h2 className="mt-3 text-3xl md:text-4xl font-black leading-tight max-w-2xl">
-              Why Choose Dr. Samhitha Alkuri for Gynecology Care?
+              Why Choose Dr. Samhitha Alukur for Gynecology Care?
             </h2>
           </div>
           <div className="flex gap-4">

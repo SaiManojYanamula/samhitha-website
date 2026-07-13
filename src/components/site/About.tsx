@@ -29,7 +29,7 @@ export function About() {
           <div>
             <div className="text-accent uppercase tracking-widest text-sm font-bold">Providing Trusted Gynecology Care in Hyderabad</div>
             <h2 className="mt-3 text-3xl md:text-4xl font-black leading-tight">
-              Meet Dr. Samhitha Alkuri — Gynecologist in Hyderabad
+              Meet Dr. Samhitha Alukur — Gynecologist in Hyderabad
             </h2>
             <p className="mt-5 text-muted-foreground">
               A highly skilled Consultant Obstetrician and Gynecologist dedicated to comprehensive

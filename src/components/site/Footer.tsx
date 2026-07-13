@@ -30,7 +30,7 @@ export function Footer() {
         <div>
           <h3 className="font-bold text-lg text-background">Services</h3>
           <ul className="mt-4 space-y-2 text-sm">
-            {["Pregnancy Care", "High-Risk Pregnancy", "Laparoscopic Surgery", "PCOS Treatment", "Fertility Counseling", "Menopause Care"].map((l) => (
+            {["Pregnancy Care", "Laparoscopic Surgery", "PCOS Treatment", "Fertility Counseling", "Menopause Care"].map((l) => (
               <li key={l}><a href="#services" className="hover:text-primary">{l}</a></li>
             ))}
           </ul>

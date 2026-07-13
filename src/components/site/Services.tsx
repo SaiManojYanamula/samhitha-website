@@ -2,7 +2,6 @@ import { Baby, HeartPulse, Stethoscope, Activity, Sparkles, Flower2, Scissors, M
 
 const services = [
   { icon: Baby, title: "Cosmic Gynecology", desc: "Holistic women’s wellness rooted in nature’s rhythms, hormonal balance, and mindful reproductive health." },
-  { icon: HeartPulse, title: "High-Risk Pregnancy Management", desc: "Specialized care for complicated pregnancies ensuring safety for both mother and baby." },
   { icon: Stethoscope, title: "Normal & Cesarean Delivery", desc: "Safe and expertly managed deliveries with advanced medical care and comfort." },
   { icon: Activity, title: "Gynecological Consultation", desc: "Expert diagnosis and treatment for menstrual issues, infections and hormonal imbalances." },
   { icon: Sparkles, title: "PCOS & Hormonal Disorder Treatment", desc: "Personalized care plans to manage PCOS, irregular periods and hormonal issues effectively." },

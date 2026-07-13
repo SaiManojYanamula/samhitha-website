@@ -4,9 +4,8 @@ import doctorHero from "@/assets/doctor-hero.jpg";
 
 const items = [
   { n: "01", img: doctorConsult, title: "AIIMS-Trained Expertise", desc: "Highly qualified specialist with strong clinical training and experience in advanced care." },
-  { n: "02", img: newbornCare, title: "High-Risk Pregnancy Specialist", desc: "Expert management of complex pregnancies with focus on mother & baby safety." },
-  { n: "03", img: doctorHero, title: "Advanced Laparoscopic Care", desc: "Minimally invasive treatments ensuring less pain, faster recovery and better outcomes." },
-  { n: "04", img: doctorConsult, title: "Patient-First Approach", desc: "Compassionate care with clear guidance, comfort and complete support at every step." },
+  { n: "02", img: doctorHero, title: "Advanced Laparoscopic Care", desc: "Minimally invasive treatments ensuring less pain, faster recovery and better outcomes." },
+  { n: "03", img: doctorConsult, title: "Patient-First Approach", desc: "Compassionate care with clear guidance, comfort and complete support at every step." },
 ];
 
 export function WhyChoose() {
@@ -32,7 +31,7 @@ export function WhyChoose() {
           </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {items.map((it) => (
             <article key={it.n} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm">
               <img src={it.img} alt={it.title} className="h-48 w-full object-cover" loading="lazy" />

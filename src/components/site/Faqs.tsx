@@ -3,13 +3,12 @@ import { Plus, Minus, MessageCircle } from "lucide-react";
 
 const faqs = [
   { q: "1. When should I visit a gynecologist?", a: "Visit if you have irregular periods, pain, pregnancy concerns, or for routine health checkups." },
-  { q: "2. Does the doctor handle high-risk pregnancies?", a: "Yes, high-risk pregnancies are managed with expert care and close monitoring." },
-  { q: "3. What treatments are available for PCOS?", a: "Treatment includes lifestyle guidance, medications, and personalized care plans." },
-  { q: "4. Is laparoscopic surgery safe?", a: "Yes, it is minimally invasive and safe with faster recovery and less pain." },
-  { q: "5. Do you provide fertility treatments?", a: "Fertility evaluation and counseling are provided to help improve chances of conception." },
-  { q: "6. How often should I go for a gynecological checkup?", a: "It is recommended to visit at least once a year for preventive care." },
-  { q: "7. What services are included in pregnancy care?", a: "Regular checkups, scans, diet guidance, and monitoring for a healthy delivery." },
-  { q: "8. How can I book an appointment?", a: "Book through the website form, phone call, or WhatsApp for quick scheduling." },
+  { q: "2. What treatments are available for PCOS?", a: "Treatment includes lifestyle guidance, medications, and personalized care plans." },
+  { q: "3. Is laparoscopic surgery safe?", a: "Yes, it is minimally invasive and safe with faster recovery and less pain." },
+  { q: "4. Do you provide fertility treatments?", a: "Fertility evaluation and counseling are provided to help improve chances of conception." },
+  { q: "5. How often should I go for a gynecological checkup?", a: "It is recommended to visit at least once a year for preventive care." },
+  { q: "6. What services are included in pregnancy care?", a: "Regular checkups, scans, diet guidance, and monitoring for a healthy delivery." },
+  { q: "7. How can I book an appointment?", a: "Book through the website form, phone call, or WhatsApp for quick scheduling." },
 ];
 
 export function Faqs() {

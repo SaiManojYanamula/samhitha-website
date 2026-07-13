@@ -34,8 +34,8 @@ export function About() {
             <p className="mt-5 text-muted-foreground">
               A highly skilled Consultant Obstetrician and Gynecologist dedicated to comprehensive
               and compassionate care for women. Trained at leading Indian institutions, she brings
-              advanced clinical expertise in managing routine gynecological concerns as well as
-              high-risk pregnancies.
+              advanced clinical expertise in managing routine gynecological concerns and complete
+              pregnancy care.
             </p>
             <p className="mt-4 text-muted-foreground">
               Her focus areas include minimally invasive gynecological procedures, pregnancy care,

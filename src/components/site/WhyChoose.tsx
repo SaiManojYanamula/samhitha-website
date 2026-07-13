@@ -44,7 +44,7 @@ export function WhyChoose() {
             <article key={it.n} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm">
               <img src={it.img} alt={it.title} className="h-48 w-full object-cover" loading="lazy" />
               <div className="p-6">
-                <div className="text-3xl font-black text-primary/40">{it.n}</div>
+                <div className="text-3xl font-black text-accent">{it.n}</div>
                 <h3 className="mt-2 font-bold text-lg">{it.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{it.desc}</p>
               </div>

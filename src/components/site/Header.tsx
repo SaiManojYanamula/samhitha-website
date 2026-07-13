@@ -19,7 +19,7 @@ export function Header() {
       <div className="hidden md:flex items-center justify-between px-6 lg:px-12 py-2 text-sm border-b border-border">
         <div className="flex items-center gap-6 text-muted-foreground">
           <span className="flex items-center gap-2"><Phone className="h-4 w-4 text-accent" /> +91-95500 01640</span>
-          <span className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> psclinic.care@example.com</span>
+          <span className="flex items-center gap-2"><Mail className="h-4 w-4 text-accent" /> kimayagynecfertility@gmail.com</span>
         </div>
         <div className="flex items-center gap-3">
           <a aria-label="Facebook" href="#" className="grid h-7 w-7 place-items-center rounded-full bg-accent text-accent-foreground"><Facebook className="h-3.5 w-3.5" /></a>

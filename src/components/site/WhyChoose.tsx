@@ -3,9 +3,14 @@ import newbornCare from "@/assets/newborn-care.jpg";
 import doctorHero from "@/assets/doctor-hero.jpg";
 
 const items = [
-  { n: "01", img: doctorConsult, title: "AIIMS-Trained Expertise", desc: "Highly qualified specialist with strong clinical training and experience in advanced care." },
-  { n: "02", img: newbornCare, title: "Advanced Laparoscopic Care", desc: "Minimally invasive treatments ensuring less pain, faster recovery and better outcomes." },
-  { n: "03", img: doctorHero, title: "Patient-First Approach", desc: "Compassionate care with clear guidance, comfort and complete support at every step." },
+  { n: "01", img: doctorConsult, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
+  { n: "02", img: doctorHero, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
+  { n: "03", img: newbornCare, title: "Laparoscopic", desc: "Minimally invasive keyhole surgeries for faster recovery, less pain and smaller scars." },
+  { n: "04", img: doctorConsult, title: "PCOS and hormonal disorder", desc: "Specialized diagnosis and management of PCOS, thyroid and hormonal imbalances." },
+  { n: "05", img: doctorHero, title: "Gynaecological consultation", desc: "Comprehensive consultations for routine checkups, infections and women’s health concerns." },
+  { n: "06", img: newbornCare, title: "Menstrual and menopausal", desc: "Expert care for irregular periods, painful cycles and menopause-related symptoms." },
+  { n: "07", img: doctorConsult, title: "Preventive women's health check up", desc: "Regular screenings and wellness exams to detect issues early and stay healthy." },
+  { n: "08", img: doctorHero, title: "Normal and caesarean pregnancy", desc: "Complete pregnancy care including safe normal delivery and planned C-section support." },
 ];
 
 export function WhyChoose() {
@@ -21,25 +26,6 @@ export function WhyChoose() {
             <p className="mt-4 text-muted-foreground max-w-2xl">
               Compassionate, expert care tailored to every stage of a woman's life — from routine wellness to advanced gynecology treatments.
             </p>
-            <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
-              {[
-                "Infertility",
-                "Cosmetic care",
-                "Laparoscopic",
-                "PCOS and hormonal disorder",
-                "Gynaecological consultation",
-                "Menstrual and menopausal",
-                "Preventive women's health check up",
-                "Normal and caesarean pregnancy",
-              ].map((item, index) => (
-                <div
-                  key={item}
-                  className="rounded-xl bg-primary/10 border border-primary/20 px-3 py-2 text-sm font-semibold text-foreground text-center"
-                >
-                  {index + 1}. {item}
-                </div>
-              ))}
-            </div>
           </div>
           <div className="flex gap-4">
             <div className="rounded-2xl bg-primary text-primary-foreground px-6 py-4 text-center">

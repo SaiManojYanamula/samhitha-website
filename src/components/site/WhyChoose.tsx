@@ -4,8 +4,8 @@ import doctorHero from "@/assets/doctor-hero.jpg";
 
 const items = [
   { n: "01", img: doctorConsult, title: "AIIMS-Trained Expertise", desc: "Highly qualified specialist with strong clinical training and experience in advanced care." },
-  { n: "02", img: doctorHero, title: "Advanced Laparoscopic Care", desc: "Minimally invasive treatments ensuring less pain, faster recovery and better outcomes." },
-  { n: "03", img: doctorConsult, title: "Patient-First Approach", desc: "Compassionate care with clear guidance, comfort and complete support at every step." },
+  { n: "02", img: newbornCare, title: "Advanced Laparoscopic Care", desc: "Minimally invasive treatments ensuring less pain, faster recovery and better outcomes." },
+  { n: "03", img: doctorHero, title: "Patient-First Approach", desc: "Compassionate care with clear guidance, comfort and complete support at every step." },
 ];
 
 export function WhyChoose() {

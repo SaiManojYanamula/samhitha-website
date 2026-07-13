@@ -31,12 +31,12 @@ export function WhyChoose() {
                 "Menstrual and menopausal",
                 "Preventive women's health check up",
                 "Normal and caesarean pregnancy",
-              ].map((item) => (
+              ].map((item, index) => (
                 <div
                   key={item}
                   className="rounded-xl bg-primary/10 border border-primary/20 px-3 py-2 text-sm font-semibold text-foreground text-center"
                 >
-                  {item}
+                  {index + 1}. {item}
                 </div>
               ))}
             </div>

@@ -7,7 +7,7 @@ export function Hero() {
     <section id="home" className="bg-surface">
       <div className="mx-auto max-w-7xl px-6 lg:px-12 py-12 lg:py-20 grid lg:grid-cols-2 gap-12 items-center">
         <div>
-          <div className="inline-flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-widest border-b-2 border-primary/30 pb-1">
+          <div className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-accent to-primary px-4 py-2 text-sm font-semibold uppercase tracking-widest text-primary-foreground shadow-sm">
             <Stethoscope className="h-4 w-4" /> Gynecologist Specialist in Hyderabad
           </div>
           <h1 className="mt-6 text-4xl md:text-5xl lg:text-6xl font-black leading-tight text-foreground">

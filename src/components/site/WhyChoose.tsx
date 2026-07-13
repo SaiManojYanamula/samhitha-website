@@ -15,7 +15,7 @@ const items = [
 
 export function WhyChoose() {
   return (
-    <section id="why" className="py-16 lg:py-24">
+    <section id="why" className="pt-8 lg:pt-10 pb-16 lg:pb-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-12">
           <div>

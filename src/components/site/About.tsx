@@ -10,7 +10,7 @@ const stats = [
 
 export function About() {
   return (
-    <section id="about" className="py-16 lg:py-24">
+    <section id="about" className="pt-16 lg:pt-24 pb-8 lg:pb-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="grid lg:grid-cols-3 gap-6 mb-12">
           {stats.map((s) => (

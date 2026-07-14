@@ -23,8 +23,8 @@ export function About() {
 
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="grid grid-cols-2 gap-4">
-            <img src={doctorHero} alt="Doctor portrait" className="rounded-2xl object-cover w-full h-[480px]" loading="lazy" width={768} height={1024} />
-            <img src={doctorConsult} alt="Doctor with patient" className="rounded-2xl object-cover w-full h-[480px] mt-10" loading="lazy" width={1024} height={768} />
+            <img src={doctorHero.url} alt="Doctor portrait" className="rounded-2xl object-cover w-full h-[480px]" loading="lazy" width={768} height={1024} />
+            <img src={doctorConsult.url} alt="Doctor with patient" className="rounded-2xl object-cover w-full h-[480px] mt-10" loading="lazy" width={1024} height={768} />
           </div>
           <div>
             <div className="text-accent uppercase tracking-widest text-sm font-bold">Providing Trusted Gynecology Care in Hyderabad</div>

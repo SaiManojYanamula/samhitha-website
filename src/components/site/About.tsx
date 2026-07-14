@@ -1,6 +1,6 @@
 import { MessageCircle } from "lucide-react";
-import doctorConsult from "@/assets/doctor-consult.jpg";
-import doctorHero from "@/assets/doctor-hero.jpg";
+import doctorConsult from "@/assets/about-doctor-2.png.asset.json";
+import doctorHero from "@/assets/about-doctor-1.png.asset.json";
 
 const stats = [
   { value: "4+", label: "Years Of Experience" },

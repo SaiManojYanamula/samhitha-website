@@ -25,11 +25,13 @@ export function Gallery() {
       </div>
 
       <div className="mt-12 relative w-full overflow-hidden">
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-16 sm:w-24 bg-gradient-to-r from-background to-transparent z-10" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-16 sm:w-24 bg-gradient-to-l from-background to-transparent z-10" />
         <div className="flex gap-4 w-max animate-gallery-scroll hover:[animation-play-state:paused]">
           {[...imgs, ...imgs].map((a, i) => (
             <div
               key={i}
-              className="flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-2xl shadow-sm border-4 border-transparent hover:border-accent hover:shadow-lg hover:brightness-105 transition-all duration-300 cursor-pointer"
+              className="flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-3xl shadow-sm border-4 border-transparent hover:border-accent hover:shadow-lg hover:brightness-105 transition-all duration-300 cursor-pointer"
             >
               <img
                 src={a.url}

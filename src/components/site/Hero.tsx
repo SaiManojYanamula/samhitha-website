@@ -62,9 +62,9 @@ export function Hero() {
       <div className="border-t border-border/60">
         <div className="mx-auto max-w-7xl px-6 lg:px-12 py-8 grid md:grid-cols-3 gap-6">
           {[
-            { color: "bg-primary", text: "text-primary-foreground", title: "Advanced Expertise", desc: "Highly qualified specialist with modern laparoscopic training and techniques.", accent: "text-primary" },
-            { color: "bg-accent", text: "text-accent-foreground", title: "Personalized Care", desc: "Every patient receives customized treatment with compassion and attention.", accent: "text-accent" },
-            { color: "bg-primary", text: "text-primary-foreground", title: "Comprehensive Women's Health", desc: "Complete care from adolescence to pregnancy and beyond, all in one place.", accent: "text-primary" },
+            { color: "bg-primary", text: "text-primary-foreground", title: "Advanced Expertise", desc: "Highly qualified specialist with modern laparoscopic training and techniques.", accent: "text-foreground" },
+            { color: "bg-accent", text: "text-accent-foreground", title: "Personalized Care", desc: "Every patient receives customized treatment with compassion and attention.", accent: "text-accent-foreground" },
+            { color: "bg-primary", text: "text-primary-foreground", title: "Comprehensive Women's Health", desc: "Complete care from adolescence to pregnancy and beyond, all in one place.", accent: "text-foreground" },
           ].map((f, i) => (
             <div key={i} className="flex gap-4 items-start p-5 rounded-2xl bg-background">
               <div className={`grid h-14 w-14 shrink-0 place-items-center rounded-xl ${f.color} ${f.text}`}>

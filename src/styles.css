@@ -59,3 +59,11 @@
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
+
+@utility animate-gallery-scroll {
+  animation: gallery-scroll 18s linear infinite;
+}
+@keyframes gallery-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}

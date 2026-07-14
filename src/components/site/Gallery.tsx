@@ -24,8 +24,8 @@ export function Gallery() {
         </div>
       </div>
 
-      <div className="mt-12 relative w-full">
-        <div className="flex gap-4 animate-gallery-scroll hover:[animation-play-state:paused]">
+      <div className="mt-12 relative w-full overflow-hidden">
+        <div className="flex gap-4 w-max animate-gallery-scroll hover:[animation-play-state:paused]">
           {[...imgs, ...imgs].map((a, i) => (
             <div
               key={i}

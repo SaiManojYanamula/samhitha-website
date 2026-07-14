@@ -29,7 +29,7 @@ export function Gallery() {
           {[...imgs, ...imgs].map((a, i) => (
             <div
               key={i}
-              className="flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-2xl shadow-sm"
+              className="flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-2xl shadow-sm border-4 border-transparent hover:border-accent hover:shadow-lg hover:brightness-105 transition-all duration-300 cursor-pointer"
             >
               <img
                 src={a.url}

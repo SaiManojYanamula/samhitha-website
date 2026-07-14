@@ -12,7 +12,7 @@ const imgs = [g1, g2, g3, g4, g5, g6, g7, g8, g9];
 
 export function Gallery() {
   return (
-    <section id="gallery" className="py-16 lg:py-24">
+    <section id="gallery" className="py-16 lg:py-24 overflow-hidden">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
         <div className="text-center max-w-3xl mx-auto">
           <div className="text-accent uppercase tracking-widest text-sm font-bold">Our Gallery</div>
@@ -22,13 +22,18 @@ export function Gallery() {
             reflect trust and professionalism.
           </p>
         </div>
+      </div>
 
-        <div className="mt-12 grid grid-cols-2 md:grid-cols-3 gap-4">
-          {imgs.map((a, i) => (
-            <div key={i} className="overflow-hidden rounded-2xl aspect-[4/3]">
+      <div className="mt-12 relative w-full">
+        <div className="flex gap-4 animate-gallery-scroll hover:[animation-play-state:paused]">
+          {[...imgs, ...imgs].map((a, i) => (
+            <div
+              key={i}
+              className="flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-2xl shadow-sm"
+            >
               <img
                 src={a.url}
-                alt={`Clinic moment ${i + 1}`}
+                alt={`Clinic moment ${(i % imgs.length) + 1}`}
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                 loading="lazy"
               />

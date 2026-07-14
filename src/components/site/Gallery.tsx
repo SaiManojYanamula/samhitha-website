@@ -1,8 +1,14 @@
-import doctorConsult from "@/assets/doctor-consult.jpg";
-import newbornCare from "@/assets/newborn-care.jpg";
-import doctorHero from "@/assets/doctor-hero.jpg";
+import g1 from "@/assets/gallery-1-4.png.asset.json";
+import g2 from "@/assets/gallery-2-3.png.asset.json";
+import g3 from "@/assets/gallery-3.png.asset.json";
+import g4 from "@/assets/gallery-4.png.asset.json";
+import g5 from "@/assets/gallery-5.png.asset.json";
+import g6 from "@/assets/gallery-6.png.asset.json";
+import g7 from "@/assets/gallery-7.png.asset.json";
+import g8 from "@/assets/gallery-8.png.asset.json";
+import g9 from "@/assets/gallery-9.png.asset.json";
 
-const imgs = [doctorConsult, newbornCare, doctorHero, newbornCare, doctorHero, doctorConsult];
+const imgs = [g1, g2, g3, g4, g5, g6, g7, g8, g9];
 
 export function Gallery() {
   return (
@@ -18,9 +24,14 @@ export function Gallery() {
         </div>
 
         <div className="mt-12 grid grid-cols-2 md:grid-cols-3 gap-4">
-          {imgs.map((src, i) => (
-            <div key={i} className={`overflow-hidden rounded-2xl ${i % 5 === 0 ? "md:row-span-2 md:col-span-1" : ""}`}>
-              <img src={src} alt={`Clinic ${i + 1}`} className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" loading="lazy" />
+          {imgs.map((a, i) => (
+            <div key={i} className="overflow-hidden rounded-2xl aspect-[4/3]">
+              <img
+                src={a.url}
+                alt={`Clinic moment ${i + 1}`}
+                className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                loading="lazy"
+              />
             </div>
           ))}
         </div>

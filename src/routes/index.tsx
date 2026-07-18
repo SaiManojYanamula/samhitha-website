@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Header } from "@/components/site/Header";
 import { Hero } from "@/components/site/Hero";
 import { About } from "@/components/site/About";
-
+import { InfertilityCare } from "@/components/site/InfertilityCare";
 import { WhyChoose } from "@/components/site/WhyChoose";
 import { Appointment } from "@/components/site/Appointment";
 import { Gallery } from "@/components/site/Gallery";

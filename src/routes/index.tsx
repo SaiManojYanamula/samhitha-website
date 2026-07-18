@@ -23,6 +23,7 @@ function Index() {
       <main>
         <Hero />
         <About />
+        <InfertilityCare />
         <WhyChoose />
         <Appointment />
         <Gallery />

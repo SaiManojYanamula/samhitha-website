@@ -1,10 +1,10 @@
 import { ArrowRight, Phone, MessageCircle } from "lucide-react";
-import doctorConsult from "@/assets/doctor-consult.jpg";
-import newbornCare from "@/assets/newborn-care.jpg";
+import blogPcos from "@/assets/blog-pcos.jpg.asset.json";
+import blogGynecologist from "@/assets/blog-gynecologist.jpg.asset.json";
 
 const posts = [
-  { img: doctorConsult, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
-  { img: newbornCare, title: "When to Visit a Gynecologist: Signs You Shouldn't Ignore", date: "April 3, 2026", excerpt: "Understand the key signs that indicate it's time to consult a specialist." },
+  { img: blogPcos.url, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
+  { img: blogGynecologist.url, title: "When to Visit a Gynecologist: Signs You Shouldn't Ignore", date: "April 3, 2026", excerpt: "Understand the key signs that indicate it's time to consult a specialist." },
 ];
 
 export function CtaBlogs() {
@@ -47,8 +47,8 @@ export function CtaBlogs() {
           <div className="mt-10 grid md:grid-cols-2 gap-6">
             {posts.map((p) => (
               <article key={p.title} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm group">
-                <div className="aspect-[16/9] overflow-hidden">
-                  <img src={p.img} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <div className="aspect-[4/3] overflow-hidden bg-secondary/40">
+                  <img src={p.img} alt={p.title} className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-500" loading="lazy" />
                 </div>
                 <div className="p-6">
                   <div className="text-xs text-accent uppercase tracking-widest">{p.date}</div>

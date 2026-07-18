@@ -1,5 +1,5 @@
-import why2 from "@/assets/why-2.jpg.asset.json";
-import why3 from "@/assets/why-3.jpg.asset.json";
+import whyInfertility from "@/assets/why-infertility.png.asset.json";
+import whyCosmetic from "@/assets/cosmetic-care-02.jpg.asset.json";
 import why4 from "@/assets/why-4.jpg.asset.json";
 import why5 from "@/assets/why-5.jpg.asset.json";
 import why6 from "@/assets/why-6.jpg.asset.json";
@@ -8,8 +8,8 @@ import why8 from "@/assets/why-8.jpg.asset.json";
 import why9 from "@/assets/why-9.jpg.asset.json";
 
 const items = [
-  { n: "01", img: why2.url, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
-  { n: "02", img: why3.url, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
+  { n: "01", img: whyInfertility.url, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
+  { n: "02", img: whyCosmetic.url, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
   { n: "03", img: why4.url, title: "Laparoscopic", desc: "Minimally invasive keyhole surgeries for faster recovery, less pain and smaller scars." },
   { n: "04", img: why5.url, title: "PCOS and hormonal disorder", desc: "Specialized diagnosis and management of PCOS, thyroid and hormonal imbalances." },
   { n: "05", img: why6.url, title: "Gynaecological consultation", desc: "Comprehensive consultations for routine checkups, infections and women’s health concerns." },
@@ -47,7 +47,7 @@ export function WhyChoose() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {items.map((it) => (
             <article key={it.n} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm">
-              <img src={it.img} alt={it.title} className="h-48 w-full object-cover" loading="lazy" />
+              <img src={it.img} alt={it.title} className="h-60 w-full object-cover" loading="lazy" />
               <div className="p-6">
                 <div className="text-3xl font-black text-accent">{it.n}</div>
                 <h3 className="mt-2 font-bold text-lg">{it.title}</h3>

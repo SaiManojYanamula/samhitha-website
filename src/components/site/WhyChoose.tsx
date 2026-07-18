@@ -1,16 +1,21 @@
-import doctorConsult from "@/assets/doctor-consult.jpg";
-import newbornCare from "@/assets/newborn-care.jpg";
-import doctorHero from "@/assets/doctor-hero.jpg";
+import why2 from "@/assets/why-2.jpg.asset.json";
+import why3 from "@/assets/why-3.jpg.asset.json";
+import why4 from "@/assets/why-4.jpg.asset.json";
+import why5 from "@/assets/why-5.jpg.asset.json";
+import why6 from "@/assets/why-6.jpg.asset.json";
+import why7 from "@/assets/why-7.jpg.asset.json";
+import why8 from "@/assets/why-8.jpg.asset.json";
+import why9 from "@/assets/why-9.jpg.asset.json";
 
 const items = [
-  { n: "01", img: doctorConsult, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
-  { n: "02", img: doctorHero, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
-  { n: "03", img: newbornCare, title: "Laparoscopic", desc: "Minimally invasive keyhole surgeries for faster recovery, less pain and smaller scars." },
-  { n: "04", img: doctorConsult, title: "PCOS and hormonal disorder", desc: "Specialized diagnosis and management of PCOS, thyroid and hormonal imbalances." },
-  { n: "05", img: doctorHero, title: "Gynaecological consultation", desc: "Comprehensive consultations for routine checkups, infections and women’s health concerns." },
-  { n: "06", img: newbornCare, title: "Menstrual and menopausal", desc: "Expert care for irregular periods, painful cycles and menopause-related symptoms." },
-  { n: "07", img: doctorConsult, title: "Preventive women's health check up", desc: "Regular screenings and wellness exams to detect issues early and stay healthy." },
-  { n: "08", img: doctorHero, title: "Normal and caesarean pregnancy", desc: "Complete pregnancy care including safe normal delivery and planned C-section support." },
+  { n: "01", img: why2.url, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
+  { n: "02", img: why3.url, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
+  { n: "03", img: why4.url, title: "Laparoscopic", desc: "Minimally invasive keyhole surgeries for faster recovery, less pain and smaller scars." },
+  { n: "04", img: why5.url, title: "PCOS and hormonal disorder", desc: "Specialized diagnosis and management of PCOS, thyroid and hormonal imbalances." },
+  { n: "05", img: why6.url, title: "Gynaecological consultation", desc: "Comprehensive consultations for routine checkups, infections and women’s health concerns." },
+  { n: "06", img: why7.url, title: "Menstrual and menopausal", desc: "Expert care for irregular periods, painful cycles and menopause-related symptoms." },
+  { n: "07", img: why8.url, title: "Preventive women's health check up", desc: "Regular screenings and wellness exams to detect issues early and stay healthy." },
+  { n: "08", img: why9.url, title: "Normal and caesarean pregnancy", desc: "Complete pregnancy care including safe normal delivery and planned C-section support." },
 ];
 
 export function WhyChoose() {

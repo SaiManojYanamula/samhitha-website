@@ -47,7 +47,7 @@ export function WhyChoose() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {items.map((it) => (
             <article key={it.n} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm">
-              <img src={it.img} alt={it.title} className="h-48 w-full object-cover" loading="lazy" />
+              <img src={it.img} alt={it.title} className="h-60 w-full object-cover" loading="lazy" />
               <div className="p-6">
                 <div className="text-3xl font-black text-accent">{it.n}</div>
                 <h3 className="mt-2 font-bold text-lg">{it.title}</h3>

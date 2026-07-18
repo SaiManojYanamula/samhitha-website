@@ -37,7 +37,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-background/10 py-5 text-center text-xs opacity-70">
-        © {new Date().getFullYear()} PS Clinic. All rights reserved.
+        © {new Date().getFullYear()} Kimaya Gynec and Fertility Centre. All rights reserved.
       </div>
     </footer>
   );

@@ -47,8 +47,8 @@ export function CtaBlogs() {
           <div className="mt-10 grid md:grid-cols-2 gap-6">
             {posts.map((p) => (
               <article key={p.title} className="rounded-2xl overflow-hidden bg-card border border-border shadow-sm group">
-                <div className="aspect-[16/9] overflow-hidden">
-                  <img src={p.img} alt={p.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <div className="aspect-[16/9] overflow-hidden bg-secondary/40">
+                  <img src={p.img} alt={p.title} className="w-full h-full object-contain object-center group-hover:scale-[1.02] transition-transform duration-500" loading="lazy" />
                 </div>
                 <div className="p-6">
                   <div className="text-xs text-accent uppercase tracking-widest">{p.date}</div>

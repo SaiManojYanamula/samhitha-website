@@ -1,5 +1,5 @@
 import whyInfertility from "@/assets/why-infertility.png.asset.json";
-import whyCosmetic from "@/assets/why-cosmetic-care.png.asset.json";
+import whyCosmetic from "@/assets/cosmetic-care-02.jpg.asset.json";
 import why4 from "@/assets/why-4.jpg.asset.json";
 import why5 from "@/assets/why-5.jpg.asset.json";
 import why6 from "@/assets/why-6.jpg.asset.json";

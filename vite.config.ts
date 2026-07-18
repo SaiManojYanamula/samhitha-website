@@ -12,4 +12,14 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  vite: {
+    server: {
+      proxy: {
+        "/__l5e/assets-v1": {
+          target: "https://gentle-web-sparkle.lovable.app",
+          changeOrigin: true,
+        },
+      },
+    },
+  },
 });

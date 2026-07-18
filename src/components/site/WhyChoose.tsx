@@ -1,5 +1,5 @@
 import why2 from "@/assets/why-2.jpg.asset.json";
-import why3 from "@/assets/why-3.jpg.asset.json";
+import whyCosmetic from "@/assets/why-cosmetic-care.png.asset.json";
 import why4 from "@/assets/why-4.jpg.asset.json";
 import why5 from "@/assets/why-5.jpg.asset.json";
 import why6 from "@/assets/why-6.jpg.asset.json";
@@ -9,7 +9,7 @@ import why9 from "@/assets/why-9.jpg.asset.json";
 
 const items = [
   { n: "01", img: why2.url, title: "Infertility", desc: "Advanced evaluation and personalized treatment plans to support your journey to parenthood." },
-  { n: "02", img: why3.url, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
+  { n: "02", img: whyCosmetic.url, title: "Cosmetic care", desc: "Aesthetic gynecology procedures to enhance confidence, comfort and feminine wellness." },
   { n: "03", img: why4.url, title: "Laparoscopic", desc: "Minimally invasive keyhole surgeries for faster recovery, less pain and smaller scars." },
   { n: "04", img: why5.url, title: "PCOS and hormonal disorder", desc: "Specialized diagnosis and management of PCOS, thyroid and hormonal imbalances." },
   { n: "05", img: why6.url, title: "Gynaecological consultation", desc: "Comprehensive consultations for routine checkups, infections and women’s health concerns." },

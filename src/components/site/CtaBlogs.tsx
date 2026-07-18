@@ -1,9 +1,10 @@
 import { ArrowRight, Phone, MessageCircle } from "lucide-react";
 import doctorConsult from "@/assets/doctor-consult.jpg";
 import newbornCare from "@/assets/newborn-care.jpg";
+import blogPcos from "@/assets/blog-pcos.jpg.asset.json";
 
 const posts = [
-  { img: doctorConsult, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
+  { img: blogPcos.url, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
   { img: newbornCare, title: "When to Visit a Gynecologist: Signs You Shouldn't Ignore", date: "April 3, 2026", excerpt: "Understand the key signs that indicate it's time to consult a specialist." },
 ];
 

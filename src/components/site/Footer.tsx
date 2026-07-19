@@ -12,9 +12,9 @@ export function Footer() {
             checkups to advanced laparoscopic treatments.
           </p>
           <div className="mt-5 flex gap-3 justify-start">
-            <a href="#" aria-label="Facebook" className="grid h-9 w-9 place-items-center rounded-full bg-primary"><Facebook className="h-4 w-4" /></a>
-            <a href="#" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-primary"><Instagram className="h-4 w-4" /></a>
-            <a href="#" aria-label="LinkedIn" className="grid h-9 w-9 place-items-center rounded-full bg-primary"><Linkedin className="h-4 w-4" /></a>
+            <a href="#" aria-label="Facebook" className="grid h-9 w-9 place-items-center rounded-full bg-primary text-foreground hover:brightness-95 transition"><Facebook className="h-4 w-4" /></a>
+            <a href="#" aria-label="Instagram" className="grid h-9 w-9 place-items-center rounded-full bg-primary text-foreground hover:brightness-95 transition"><Instagram className="h-4 w-4" /></a>
+            <a href="#" aria-label="LinkedIn" className="grid h-9 w-9 place-items-center rounded-full bg-primary text-foreground hover:brightness-95 transition"><Linkedin className="h-4 w-4" /></a>
           </div>
         </div>
 

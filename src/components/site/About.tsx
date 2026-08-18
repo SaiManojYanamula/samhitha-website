@@ -3,16 +3,17 @@ import doctorConsult from "@/assets/about-doctor-2.png.asset.json";
 import doctorHero from "@/assets/about-doctor-1.png.asset.json";
 
 const stats = [
-  { value: "4+", label: "Years Of Experience" },
-  { value: "103+", label: "Successful Treatments" },
-  { value: "32+", label: "Happy Patients" },
+  { value: "12+", label: "Years of Experience" },
+  { value: "13K+", label: "Consultations" },
+  { value: "9K+", label: "Treatments" },
+  { value: "13K+", label: "Women's Health Cases" },
 ];
 
 export function About() {
   return (
     <section id="about" className="pt-16 lg:pt-24 pb-8 lg:pb-10">
       <div className="mx-auto max-w-7xl px-6 lg:px-12">
-        <div className="grid lg:grid-cols-3 gap-6 mb-12">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
           {stats.map((s) => (
             <div key={s.label} className="rounded-2xl border border-border bg-card p-8 text-center shadow-sm">
               <div className="text-5xl font-black text-primary">{s.value}</div>

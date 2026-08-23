@@ -21,6 +21,16 @@ const reviews = [
     title: "Good laparoscopic Gynecologist",
     text: "Dr. Samhitha Alukur is an exceptional laparoscopic surgeon. The surgery was done with quick recovery time. I felt reassured throughout the entire process. The entire OT staff and anaesthesia team was extremely good. The support staff was also professional and caring, which made the experience even better. I highly recommend Dr. Samhitha Alukur to anyone seeking a good laparoscopic Gynecologist. I am very happy with the care I received.",
   },
+  {
+    name: "Ananya K",
+    title: "Best gynecologist experience",
+    text: "From the first visit, Dr. Samhitha Alukur made me feel comfortable and heard. She explained every step of my treatment clearly and was always available to answer my questions. The staff is warm and the hospital is very clean. I am truly grateful for the care I received.",
+  },
+  {
+    name: "Priya Reddy",
+    title: "Highly recommend for PCOS care",
+    text: "I visited Dr. Samhitha Alukur for PCOS and hormonal concerns. She created a personalized plan that actually worked for me. Her calm approach and detailed guidance gave me confidence throughout the journey. I would definitely recommend her to anyone looking for genuine women's health care.",
+  },
 ];
 
 export function Testimonials() {

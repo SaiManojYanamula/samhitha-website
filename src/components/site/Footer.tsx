@@ -36,8 +36,9 @@ export function Footer() {
           </ul>
         </div>
       </div>
-      <div className="border-t border-background/10 py-5 text-center text-xs opacity-70">
-        © {new Date().getFullYear()} Kimaya Gynec and Fertility Centre. All rights reserved.
+      <div className="border-t border-background/10 py-5 px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs opacity-70">
+        <span>© {new Date().getFullYear()} Kimaya Gynec and Fertility Centre. All rights reserved.</span>
+        <span className="opacity-80">Made by NarrativeX</span>
       </div>
     </footer>
   );

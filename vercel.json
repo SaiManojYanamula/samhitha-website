@@ -1,8 +1,5 @@
 {
-  "rewrites": [
-    {
-      "source": "/__l5e/:path*",
-      "destination": "https://gentle-web-sparkle.lovable.app/__l5e/:path*"
-    }
-  ]
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build"
 }

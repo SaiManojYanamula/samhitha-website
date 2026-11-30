@@ -33,7 +33,10 @@ export function Appointment() {
         </div>
 
         <form
-          onSubmit={(e) => { e.preventDefault(); alert("Thank you! We'll reach out shortly."); }}
+          // Online submissions are not connected yet: nothing is sent or stored.
+          // Tell the visitor honestly and point them to the existing phone/WhatsApp
+          // booking channel until a hospital-owned form integration is configured.
+          onSubmit={(e) => { e.preventDefault(); alert("Online booking is not available yet — your details have not been sent. Please call or WhatsApp +91-95500 01640 to book an appointment."); }}
           className="rounded-2xl bg-card p-8 shadow-lg border border-border space-y-4"
         >
           <div className="grid sm:grid-cols-2 gap-4">

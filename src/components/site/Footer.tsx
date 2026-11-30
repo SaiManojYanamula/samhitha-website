@@ -1,12 +1,12 @@
 import { Facebook, Instagram, Linkedin, Mail, MapPin, Phone } from "lucide-react";
-import logo from "@/assets/kimaya-logo-clean.png.asset.json";
+import logo from "@/assets/kimaya-logo-clean.png";
 
 export function Footer() {
   return (
   <footer id="contact" className="bg-foreground text-background/90">
       <div className="mx-auto max-w-7xl px-6 lg:px-12 py-16 grid md:grid-cols-3 gap-10 lg:gap-16 text-left md:text-left">
         <div className="flex flex-col items-start">
-          <img src={logo.url} alt="Kimaya Gynec and Fertility Center" className="h-14 w-auto" />
+          <img src={logo} alt="Kimaya Gynec and Fertility Center" className="h-14 w-auto" />
           <p className="mt-4 text-sm opacity-80 max-w-xs">
             Compassionate, expert gynecology and pregnancy care in Hyderabad — from routine
             checkups to advanced laparoscopic treatments.

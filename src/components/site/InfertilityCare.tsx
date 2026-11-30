@@ -1,5 +1,5 @@
 import { Users, FlaskConical, CalendarCheck, Heart, Baby, HeartHandshake } from "lucide-react";
-import doctorImg from "@/assets/about-doctor-1.png.asset.json";
+import doctorImg from "@/assets/about-doctor-1.png";
 
 const services = [
   { icon: Users, label: "Fertility Evaluation" },
@@ -43,7 +43,7 @@ export function InfertilityCare() {
           <div className="relative">
             <div className="rounded-3xl overflow-hidden border border-border shadow-lg bg-card">
               <img
-                src={doctorImg.url}
+                src={doctorImg}
                 alt="Dr. Samhitha Alukur discussing fertility care"
                 className="w-full h-auto object-cover"
                 loading="lazy"

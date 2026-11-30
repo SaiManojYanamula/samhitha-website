@@ -1,6 +1,6 @@
 import { ArrowRight, PhoneCall, Stethoscope } from "lucide-react";
-import doctorHero from "@/assets/hero-doctor.png.asset.json";
-import newbornCare from "@/assets/hero-newborn.png.asset.json";
+import doctorHero from "@/assets/hero-doctor.png";
+import newbornCare from "@/assets/hero-newborn.png";
 
 export function Hero() {
   return (
@@ -39,7 +39,7 @@ export function Hero() {
 
         <div className="grid grid-cols-2 gap-4">
           <div className="relative rounded-2xl overflow-hidden bg-card shadow-md">
-            <img src={doctorHero.url} alt="Dr. Samhitha Alukur" className="w-full h-[420px] object-cover" width={768} height={1024} />
+            <img src={doctorHero} alt="Dr. Samhitha Alukur" className="w-full h-[420px] object-cover" width={768} height={1024} />
             <div className="absolute bottom-3 left-3 right-3 rounded-xl bg-background/90 backdrop-blur px-4 py-2 text-center font-bold text-accent tracking-wide">
               DR. SAMHITHA ALUKUR
             </div>
@@ -52,7 +52,7 @@ export function Hero() {
               </span>
             </a>
             <div className="rounded-2xl overflow-hidden bg-card shadow-md flex-1">
-              <img src={newbornCare.url} alt="Newborn care" className="w-full h-full object-cover" loading="lazy" width={768} height={1024} />
+              <img src={newbornCare} alt="Newborn care" className="w-full h-full object-cover" loading="lazy" width={768} height={1024} />
             </div>
           </div>
         </div>

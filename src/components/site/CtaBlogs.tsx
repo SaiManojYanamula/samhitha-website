@@ -1,10 +1,10 @@
 import { ArrowRight, Phone, MessageCircle } from "lucide-react";
-import blogPcos from "@/assets/blog-pcos.jpg.asset.json";
-import blogGynecologist from "@/assets/blog-gynecologist.jpg.asset.json";
+import blogPcos from "@/assets/blog-pcos.jpg";
+import blogGynecologist from "@/assets/blog-gynecologist.jpg";
 
 const posts = [
-  { img: blogPcos.url, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
-  { img: blogGynecologist.url, title: "When to Visit a Gynecologist: Signs You Shouldn't Ignore", date: "April 3, 2026", excerpt: "Understand the key signs that indicate it's time to consult a specialist." },
+  { img: blogPcos, title: "Understanding PCOS: Symptoms, Causes, and Treatment Options", date: "April 3, 2026", excerpt: "PCOS is a common hormonal condition. Learn about symptoms, causes and effective treatment options." },
+  { img: blogGynecologist, title: "When to Visit a Gynecologist: Signs You Shouldn't Ignore", date: "April 3, 2026", excerpt: "Understand the key signs that indicate it's time to consult a specialist." },
 ];
 
 export function CtaBlogs() {

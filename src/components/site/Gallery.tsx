@@ -1,12 +1,12 @@
-import g1 from "@/assets/gallery-1-4.png.asset.json";
-import g2 from "@/assets/gallery-2-3.png.asset.json";
-import g3 from "@/assets/gallery-3.png.asset.json";
-import g4 from "@/assets/gallery-4.png.asset.json";
-import g5 from "@/assets/gallery-5.png.asset.json";
-import g6 from "@/assets/gallery-6.png.asset.json";
-import g7 from "@/assets/gallery-7.png.asset.json";
-import g8 from "@/assets/gallery-8.png.asset.json";
-import g9 from "@/assets/gallery-9.png.asset.json";
+import g1 from "@/assets/gallery-1-4.png";
+import g2 from "@/assets/gallery-2-3.png";
+import g3 from "@/assets/gallery-3.png";
+import g4 from "@/assets/gallery-4.png";
+import g5 from "@/assets/gallery-5.png";
+import g6 from "@/assets/gallery-6.png";
+import g7 from "@/assets/gallery-7.png";
+import g8 from "@/assets/gallery-8.png";
+import g9 from "@/assets/gallery-9.png";
 
 const captions = [
   "Compassionate Consultation",
@@ -70,7 +70,7 @@ export function Gallery() {
                 className="group relative flex-shrink-0 w-72 sm:w-80 md:w-96 h-56 sm:h-60 md:h-72 overflow-hidden rounded-3xl shadow-sm border-4 border-transparent hover:border-accent hover:shadow-xl transition-all duration-300 cursor-pointer"
               >
                 <img
-                  src={a.url}
+                  src={a}
                   alt={caption}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"

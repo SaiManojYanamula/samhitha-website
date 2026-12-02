@@ -17,7 +17,7 @@ cutover to `https://drsamhithaalukur.in`.
 | Item | Current state | Needed |
 | --- | --- | --- |
 | Google Tag Manager | Disabled. It loads only if `VITE_GTM_ID` is set at build time. The previous container `GTM-WJ22BKX2` has unknown ownership. | Confirm the hospital owns that container or provide a hospital-owned one, then set `VITE_GTM_ID` for production only. |
-| Appointment form | Sends nothing, and the live site never did either. Submitting shows: "Online booking is not available yet — your details have not been sent. Please call or WhatsApp…". | Choose a hospital-owned destination (email service, CRM or sheet), add spam protection and a privacy notice, then restore a success message. |
+| Appointment form | Backend implemented: `/api/appointments` sends HMAC-signed requests to the hospital's Apps Script, which writes to the "Samhitha - Appointment Enquiries" sheet. Until the server variables are set, the form sends nothing and says so. Success is shown only after the row is confirmed. | Follow `apps-script/README.md`: create the secret, set Script Properties, deploy the web app, set the Vercel variables, test in TEST mode, then switch to PRODUCTION with approval. Add a privacy notice near the form (medical data). |
 | Analytics / Ads / Meta Pixel | None present. | Configure through the hospital's GTM if required. |
 
 ## Search Console ownership
